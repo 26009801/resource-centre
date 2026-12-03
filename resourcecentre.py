@@ -20,6 +20,13 @@ l = [
 ]
 
 
+def print_header(message):
+ print("")
+ print("==============================================")
+ print(message)
+ print("==============================================")
+
+
 def menu():
     choice = -1
     # valid choices are 0 to 4 (0 = Quit)
@@ -42,13 +49,7 @@ def go():
     while x != 0:
 
         if x == 1:
-            print("")
-            print("==============================================")
             print("Add an item")
-            print("==============================================")
-            print("\nItem types:")
-            print("1. Digital Camera")
-            print("2. Laptop")
             item_type = int(input("Enter option to select item type >"))
             if item_type == 1:
                 tag = input("Enter asset tag >")
@@ -143,10 +144,5 @@ def go():
         x = menu()
 
     print("Good bye.")
-
-
-def tag_unused():
-    return "___never___"
-
 
 go()
